@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Status Gaji & TPP – Demo Clean</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f9fafb;
+      color: #374151;
+    }
+    .btn-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      padding: 1rem 1.5rem;
+      border-radius: 1rem;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      background: #ffffff;
+      border: 2px solid #e5e7eb;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .btn-link:hover {
+      border-color: #6366f1;
+      color: #ffffff;
+      background: linear-gradient(90deg, #6366f1, #4f46e5);
+      box-shadow: 0 6px 18px rgba(99,102,241,0.35);
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-6">
+  <div class="w-full max-w-2xl bg-white rounded-3xl shadow-xl p-10 space-y-10">
+
+    <!-- Header -->
+    <header class="text-center space-y-3">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-indigo-700">
+        Status Gaji & TPP Online
+      </h1>
+      <p class="text-gray-500">
+        <em>Demo desain awal</em> – Tampilan <span class="text-indigo-600">belum final</span><br>
+        untuk pengenalan ke client.
+      </p>
+    </header>
+
+    <!-- Links -->
+    <div class="space-y-5">
+      <!-- Admin -->
+      <a href="https://gajipimpinan-layanan.vercel.app/" target="_blank" class="btn-link">
+        <i class="fas fa-user-cog text-indigo-600 text-lg"></i>
+        Admin (Layanan)
+      </a>
+
+      <!-- Pimpinan -->
+      <a href="https://gajipimpinan-rizkywhaqiqis-projects.vercel.app/" target="_blank" class="btn-link">
+        <i class="fas fa-user-tie text-indigo-600 text-lg"></i>
+        Pimpinan
+      </a>
+
+      <!-- Pegawai -->
+      <a href="https://pegawaigaji.vercel.app/" target="_blank" class="btn-link">
+        <i class="fas fa-users text-indigo-600 text-lg"></i>
+        Pegawai
+      </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center pt-6 border-t border-gray-200">
+      <p class="text-xs text-gray-500">
+        Prototype – Tampilan masih dapat berubah sesuai masukan client<br>
+        <span class="text-indigo-600 font-semibold">by rizkywahyuhaqiqi</span>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
